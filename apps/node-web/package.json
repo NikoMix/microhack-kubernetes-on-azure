@@ -19,24 +19,24 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@azure/monitor-opentelemetry": "1.18.1",
-    "@opentelemetry/auto-instrumentations-node": "0.77.0",
-    "@opentelemetry/exporter-trace-otlp-grpc": "0.219.0",
-    "@opentelemetry/exporter-trace-otlp-proto": "0.219.0",
-    "@opentelemetry/resources": "2.8.0",
-    "@opentelemetry/sdk-node": "0.219.0",
-    "@opentelemetry/semantic-conventions": "1.41.1",
-    "fastify": "5.8.5"
+    "@azure/monitor-opentelemetry": "1.21.0",
+    "@opentelemetry/auto-instrumentations-node": "0.84.1",
+    "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
+    "@opentelemetry/exporter-trace-otlp-proto": "0.302.0",
+    "@opentelemetry/resources": "3.1.2",
+    "@opentelemetry/sdk-node": "0.302.0",
+    "@opentelemetry/semantic-conventions": "1.45.0",
+    "fastify": "5.12.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.0.1",
-    "eslint": "10.5.0",
-    "eslint-config-prettier": "10.1.8",
-    "prettier": "3.8.4",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.62.0",
-    "vitest": "4.1.9"
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "prettier": "3.10.2",
+    "typescript": "7.0.2",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
     "@opentelemetry/core": "2.8.0"
